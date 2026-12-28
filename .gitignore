@@ -1,0 +1,16 @@
+# Lingkungan dan cache Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Kredensial dan pengaturan lokal
+.env
+.env.*
+!.env.example
+.vscode/
+
+# Dataset, hasil eksperimen, dan model
+/data/
+/results/
+/models/
+*.gz
